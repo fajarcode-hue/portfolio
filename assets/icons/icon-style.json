@@ -1,0 +1,4 @@
+{"name":"fajar-outline","grid":24,"live":20,"paint":"stroke","prefix":"ic","stroke":{"width":1.75,"linecap":"round","linejoin":"round"},"radius":{"outer":2.5,"inner":1},"tones":{"line":{"fallbackOpacity":1}},
+"palette":{"light":{"default":{"line":"#0E2230"},"hover":{"line":"#0E2230"},"active":{"line":"#8A4B00"},"disabled":{"line":"#8FA0A8"}},"dark":{"default":{"line":"#E6EDEE"}}},"sizes":[16,20,24],"darkMode":"class",
+"context":{"font":"Gantari, sans-serif","radius":10,"brand":"#F6A72C","onBrand":"#0E2230","surface":"#E6EDEE","sidebar":"#FFFFFF","text":"#0E2230","border":"#CBD6D9","surfaceDark":"#0E2230","sidebarDark":"#15303F","textDark":"#E6EDEE","borderDark":"#2A4656"},
+"rationale":[{"decision":"garis 1.75 ujung bulat","because":"mengikuti bentuk bulat Gabarito","source":"css/style.css"}]}

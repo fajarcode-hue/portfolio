@@ -1,221 +1,221 @@
-<!DOCTYPE html>
-
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="stylesheet" href="styles/styles.css">
-    <link rel="stylesheet" href="styles/responsive.css">
-    <title>Fajar Sindu Nugroho - Front End Developer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fajar Sindu Nugroho, front end developer</title>
+<meta name="description" content="Portofolio Fajar Sindu Nugroho, front end developer. Website untuk Antara Creative Indonesia, Sekartaji Fruits, Jafa Indo Corpora, Entiket, dan SuratinAI.">
+<meta name="theme-color" content="#0E2230">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Fajar Sindu Nugroho, front end developer">
+<meta property="og:description" content="Lima website untuk lima urusan: event organizer, toko buah, penempatan kerja, tiket acara, dan surat kantor.">
+<meta property="og:image" content="https://fajar-sindu-nugroho-portofolio.vercel.app/assets/img/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/gantari.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+<a class="skip" href="#karya">Lewati ke karya</a>
+<canvas id="scene" aria-hidden="true"></canvas>
 
-    <header>
-        <div class="main-container">
-            <div class="nav">
-                <div class="logo">
-                    <a href="/">FSN</a>
-                </div>
+<header class="nav" data-tone="gelap">
+  <a class="nav-name" href="#atas">Fajar Sindu</a>
+  <p class="nav-clock" aria-hidden="true"><span class="nav-sun"></span><span id="jam">05.00</span></p>
+  <nav aria-label="Utama">
+    <a href="#karya">Karya</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
 
-                <nav>
-                    <ul>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#skills">Skills</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                        <li><a href="/images/portfolio.pdf" target="_blank">
-                        <button class="btn">Resume</button></a></li>
-                    </ul>
-                </nav>
+<main>
+<section class="hero" id="atas" data-tone="gelap">
+  <div class="hero-sky" id="langit"></div>
+  <div class="hero-body wrap" id="hero-body">
+    <div class="hero-text">
+      <h1>Fajar Sindu Nugroho, front end developer</h1>
+      <p>Event organizer, toko buah, penempatan kerja, tiket acara, sampai surat kantor. Lima website yang saya bangun ada di bawah.</p>
+      <div class="row">
+        <a class="btn btn-sun" href="#karya">Lihat karya <svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#turun"/></svg></a>
+        <a class="btn btn-line" href="#kontak">Hubungi saya</a>
+      </div>
+    </div>
+    <div class="sun-ctl">
+      <label for="matahari"><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#geser"/></svg> Geser mataharinya</label>
+      <input type="range" id="matahari" min="0" max="1000" value="20" aria-valuetext="05.00">
+      <p class="sun-ends" aria-hidden="true"><span>05.00</span><span>18.00</span></p>
+    </div>
+  </div>
+</section>
 
-                <div class="burger">
-                    <div class="line-1"></div>
-                    <div class="line-2"></div>
-                    <div class="line-3"></div>
-                </div>
+<section class="karya" id="karya" data-tone="terang">
+  <div class="wrap karya-head">
+    <h2>Lima website, lima urusan yang berbeda</h2>
+    <ul class="index" id="index">
+      <li><a href="#antara" style="--w:#E4B73B" data-thumb="thumb-antara"><span class="ix-name">Antara Creative Indonesia</span><span class="ix-what">Event organizer</span><span class="ix-state">Aktif</span></a></li>
+      <li><a href="#sekartaji" style="--w:#F08C7E" data-thumb="thumb-sekartaji"><span class="ix-name">Sekartaji Fruits</span><span class="ix-what">Toko buah</span><span class="ix-state">Aktif</span></a></li>
+      <li><a href="#suratin" style="--w:#FFE66B" data-thumb="suratin-masuk"><span class="ix-name">SuratinAI</span><span class="ix-what">Aplikasi surat kantor</span><span class="ix-state">Dikembangkan</span></a></li>
+      <li><a href="#entiket" style="--w:#FF9D5C" data-thumb="entiket"><span class="ix-name">Entiket</span><span class="ix-what">Tiket acara</span><span class="ix-state">Belum dihosting</span></a></li>
+      <li><a href="#jafa" style="--w:#9DB4F2" data-thumb="jafa-beranda"><span class="ix-name">Jafa Indo Corpora</span><span class="ix-what">Penempatan kerja</span><span class="ix-state">Belum dihosting</span></a></li>
+    </ul>
+    <img class="ix-thumb" id="ix-thumb" alt="" aria-hidden="true">
+  </div>
 
-                
-            </div>
-            <section id="hero">
-                <div class="hero-left">
-                    <h3 class="title">My name is</h3>
-                    <h1 class="hero-name">Fajar <span>Sindu Nugroho</span></h1>
-                    <p>A dedicated Front End Developer with a passion for building engaging and responsive websites. My expertise lies in crafting intuitive user interfaces using modern technologies like HTML, CSS, and JavaScript.</p>
-                </div>
-                <div class="hero-right">
-                    <img src="./images/fajar.png" alt="Person Standing">
-                </div>
-            </section>
-        </div>
+  <article class="stage st-antara" id="antara">
+    <div class="beam beam-l" aria-hidden="true"></div><div class="beam beam-r" aria-hidden="true"></div>
+    <header class="stage-head">
+      <div><h3>Antara Creative Indonesia</h3>
+      <p>Situs event organizer di Prambanan, Klaten. Isinya layanan, arsip acara seperti Ngabudayan Fest, after movie, dan kalkulator anggaran untuk menaksir biaya produksi sebelum menghubungi tim.</p></div>
+      <a class="btn btn-gold" href="https://antaracreativeindonesia.com" target="_blank" rel="noopener"><span class="buka">Buka</span> antaracreativeindonesia.com <svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#buka"/></svg></a>
     </header>
+    <div class="viewer" data-viewer data-name="Antara Creative Indonesia" data-desktop="assets/img/antara-desktop.webp" data-dsize="1440x5608" data-mobile="assets/img/antara-mobile.webp" data-msize="540x11768"></div>
+  </article>
 
-    <section id="services">
+  <article class="stage st-sekar" id="sekartaji">
+    <header class="stage-head">
+      <div><h3>Sekartaji Fruits</h3>
+      <p>Toko buah di Pasar Kutoarjo, Purworejo. Harga di katalog diperbarui tiap minggu, setiap buah punya riwayat harga, dan pesanan langsung masuk ke WhatsApp.</p></div>
+      <a class="btn btn-red" href="https://sekartajifruits.com" target="_blank" rel="noopener"><span class="buka">Buka</span> sekartajifruits.com <svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#buka"/></svg></a>
+      <div class="fruit-ctl"><button type="button" class="btn btn-quiet" id="tambah-buah">Tambah buah</button><p class="hint">Buahnya bisa dilempar</p></div>
+    </header>
+    <div class="viewer" data-viewer data-only="mobile" data-name="Sekartaji Fruits" data-mobile="assets/img/sekartaji-mobile.webp" data-msize="540x11848" id="hp-sekar"></div>
+    <div class="fruits" id="fruits" aria-hidden="true"></div>
+  </article>
 
-        <div class="services main-container">
-            <h3 class="title">Services</h3>
-            <h1 class="section-title services-title">Specialized In</h1>
-
-            <div class="grid-3">
-                <div class="service">
-                    <div class="service-icon">
-                        <svg width="24" height="24" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m19 20.25c0-.402-.356-.75-.75-.75-2.561 0-11.939 0-14.5 0-.394 0-.75.348-.75.75s.356.75.75.75h14.5c.394 0 .75-.348.75-.75zm-12.023-7.083c-1.334 3.916-1.48 4.232-1.48 4.587 0 .527.46.749.749.749.352 0 .668-.137 4.574-1.493zm1.06-1.061 3.846 3.846 8.824-8.814c.195-.195.293-.451.293-.707 0-.255-.098-.511-.293-.706-.692-.691-1.742-1.741-2.435-2.432-.195-.195-.451-.293-.707-.293-.254 0-.51.098-.706.293z" fill-rule="nonzero"/></svg>
-                    </div>
-                    <h4>Accounting</h4>
-                    <p>I am skilled in managing finances, preparing budgets, and handling tax reports. I use accounting software effectively and ensure accuracy in financial documents.</p>
-                </div>
-
-                <div class="service">
-                    <div class="service-icon">
-                        <svg width="24" height="24" clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m21 4c0-.478-.379-1-1-1h-16c-.62 0-1 .519-1 1v16c0 .621.52 1 1 1h16c.478 0 1-.379 1-1zm-16.5.5h15v15h-15zm13.5 9c0-.276-.224-.5-.5-.5h-4c-.276 0-.5.224-.5.5v4c0 .276.224.5.5.5h4c.276 0 .5-.224.5-.5zm-10.061 1.99-1.218-1.218c-.281-.281-.282-.779 0-1.061s.78-.281 1.061 0l1.218 1.218 1.218-1.218c.281-.281.779-.282 1.061 0s.281.78 0 1.061l-1.218 1.218 1.218 1.218c.281.281.282.779 0 1.061s-.78.281-1.061 0l-1.218-1.218-1.218 1.218c-.281.281-.779.282-1.061 0s-.281-.78 0-1.061zm8.561-.99v2h-2v-2zm-7.5-8.5c1.656 0 3 1.344 3 3s-1.344 3-3 3-3-1.344-3-3 1.344-3 3-3zm9 5.25c0-.399-.353-.75-.75-.75-1.153 0-2.347 0-3.5 0-.397 0-.75.351-.75.75s.353.75.75.75h3.5c.397 0 .75-.351.75-.75zm-9-3.75c-.828 0-1.5.672-1.5 1.5s.672 1.5 1.5 1.5 1.5-.672 1.5-1.5-.672-1.5-1.5-1.5zm9 1.5c0-.399-.353-.75-.75-.75-1.153 0-2.347 0-3.5 0-.397 0-.75.351-.75.75s.353.75.75.75h3.5c.397 0 .75-.351.75-.75zm0-2.25c0-.399-.353-.75-.75-.75-1.153 0-2.347 0-3.5 0-.397 0-.75.351-.75.75s.353.75.75.75h3.5c.397 0 .75-.351.75-.75z" fill-rule="nonzero"/></svg>
-                    </div>
-                    <h4>Front End Developer</h4>
-                    <p>I build responsive websites and apps using HTML, CSS, and JavaScript. I focus on creating smooth, interactive user experiences.</p>
-                </div>
-
-                <div class="service">
-                    <div class="service-icon">
-                        <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M11.5 23l-8.5-4.535v-3.953l5.4 3.122 3.1-3.406v8.772zm1-.001v-8.806l3.162 3.343 5.338-2.958v3.887l-8.5 4.534zm-10.339-10.125l-2.161-1.244 3-3.302-3-2.823 8.718-4.505 3.215 2.385 3.325-2.385 8.742 4.561-2.995 2.771 2.995 3.443-2.242 1.241v-.001l-5.903 3.27-3.348-3.541 7.416-3.962-7.922-4.372-7.923 4.372 7.422 3.937v.024l-3.297 3.622-5.203-3.008-.16-.092-.679-.393v.002z"/></svg>
-                    </div>
-                    <h4>Back End Developer</h4>
-                    <p>I develop server-side logic and databases to support web applications. My expertise includes working with server-side languages, managing APIs, and ensuring data security.</p>
-                </div>
-            </div>
+  <article class="stage st-surat" id="suratin">
+    <header class="stage-head">
+      <div><h3>SuratinAI</h3>
+      <p>Aplikasi yang sedang saya kembangkan. Unggah satu surat Word, AI menandai bagian yang berubah, lalu surat sejenis berikutnya cukup dibuat dari form. Coba idenya di sini.</p></div>
+    </header>
+    <div class="surat">
+      <form class="surat-form" id="surat-form" autocomplete="off">
+        <label>Dibayarkan kepada<input name="nama" data-f="surat.nama" value="Sekar Wulandari" maxlength="60"></label>
+        <label>Untuk keperluan<input name="perlu" data-f="surat.perlu" value="Sewa tenda dan kursi" maxlength="80"></label>
+        <label>Jumlah<span class="money"><span>Rp</span><input name="jumlah" data-f="surat.jumlah" inputmode="numeric" value="2.750.000" maxlength="19"></span></label>
+        <button class="btn btn-yellow" type="submit">Terbitkan surat</button>
+        <p class="hint" id="surat-info" role="status">Demo kecil, bukan aplikasi aslinya</p>
+      </form>
+      <div class="paper-wrap"><div class="paper paper-b" aria-hidden="true"></div><div class="paper paper-a" aria-hidden="true"></div>
+        <div class="paper" id="paper">
+          <div class="kop"><span class="kop-logo" aria-hidden="true"></span><div><b>CV Contoh Sejahtera</b><span>Jl. Contoh No. 1, Yogyakarta</span></div></div>
+          <h4>Berita Acara Pembayaran</h4>
+          <p class="no">Nomor: <mark id="s-no">001/BAP/XII/2026</mark></p>
+          <p>Pada hari ini, <mark id="s-tgl">25 Desember 2026</mark>, telah dibayarkan kepada <mark id="s-nama">Sekar Wulandari</mark> uang sejumlah <mark id="s-jumlah">Rp2.750.000</mark> <span id="s-bilang">(dua juta tujuh ratus lima puluh ribu rupiah)</span>.</p>
+          <p>Pembayaran tersebut digunakan untuk <mark id="s-perlu">Sewa tenda dan kursi</mark>.</p>
+          <p>Demikian berita acara ini dibuat untuk dipergunakan sebagaimana mestinya.</p>
+          <div class="ttd"><span>Yang menerima</span><span>Yang membayar</span></div>
         </div>
-        
+      </div>
+    </div>
+    <div class="shots">
+      <figure><img src="assets/img/suratin-masuk.webp" width="1600" height="1000" loading="lazy" alt="Halaman masuk SuratinAI dengan contoh surat berita acara pembayaran"><figcaption>Halaman masuk</figcaption></figure>
+      <figure><img src="assets/img/suratin-daftar.webp" width="1600" height="1000" loading="lazy" alt="Halaman pendaftaran organisasi di SuratinAI"><figcaption>Pendaftaran organisasi</figcaption></figure>
+    </div>
+  </article>
 
-    </section>
-
-    <section id="skills">
-
-        <div class="skills main-container">
-            <h3 class="title">Learning Path</h3>
-            <h1 class="section-title">Skills & Education</h1>
-
-            <div class="skills-grid">
-                <div class="skills-left">
-
-                    <div class="education">
-                        <div class="line">
-                            <div></div>
-                        </div>
-
-                        <div class="education-info">
-                            <h4 class="education-title">SMA Negeri 1 Pakem</h4>
-                            <p>Graduated from Senior High School with a major in Social Sciences (IPS)</p>
-                            <h4 class="education-years">2020 - 2023</h4>
-                        </div>
-                    </div>
-
-                    <div class="education">
-                        <div class="line">
-                            <div></div>
-                        </div>
-
-                        <div class="education-info">
-                            <h4 class="education-title">Yogyakarta State University</h4>
-                            <p>Currently pursuing a degree in Office Administration Education</p>
-                            <h4 class="education-years">2023 - Now</h4>
-                        </div>
-                    </div>
-
-                    <div class="education">
-                        <div class="line">
-                            <div></div>
-                        </div>
-
-                        <div class="education-info">
-                            <h4 class="education-title">University AMIKOM Yogyakarta</h4>
-                            <p>Currently pursuing a degree in Information Systems</p>
-                            <h4 class="education-years">2024 - Now</h4>
-                        </div>
-                    </div>
-                    
-                </div>
-                <div class="skills-right">
-                    <p>I have strong front-end development skills, including expertise in HTML, CSS, and JavaScript, as well as experience with frameworks like React and Vue.js. I excel in creating responsive, user-friendly interfaces and ensuring cross-browser compatibility. To stay current with the latest trends and best practices, I actively engage in online courses, webinars, and contribute to personal and open-source projects.</p>
-
-                    <div class="skills-list">
-                        <ul>
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>Performance Optimization</li>
-                            <li>Cross Browser Compatibility</li>
-                        </ul>
-                        
-                        <ul>
-                            <li>JavaScript</li>
-                            <li>Version Control</li>
-                            <li>Responsive Design</li>
-                            <li>Tools and Build</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
+  <article class="stage st-tiket" id="entiket">
+    <header class="stage-head">
+      <div><h3>Entiket</h3>
+      <p>Situs penjualan tiket acara, dari panggung musik sampai pameran seni. Pengunjung menjelajah menurut kategori dan melihat harga mulai sejak halaman pertama.</p></div>
+    </header>
+    <div class="tiket-grid">
+      <img class="shot" src="assets/img/entiket.webp" width="1179" height="649" loading="lazy" alt="Halaman depan Entiket dengan judul Tiket untuk momen yang tak ingin kamu lewatkan">
+      <div class="tiket-side">
+        <div class="ticket" id="ticket">
+          <div class="tk-main"><p class="tk-date">5 sampai 15 Nov 2026</p><p class="tk-title" data-f="tiket.judul">Indonesia Art Week 2026</p><p class="tk-place" data-f="tiket.tempat">Jakarta</p><p class="tk-price">Rp75.000</p></div>
+          <div class="tk-stub" id="stub"><span class="tk-bar" aria-hidden="true"></span><span>Sobek di sini</span></div>
         </div>
+        <button type="button" class="btn btn-orange" id="sobek"><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#tiket"/></svg><span>Sobek tiket</span></button>
+        <p class="hint" id="tiket-info" role="status">Tarik ujung tiketnya</p>
+      </div>
+    </div>
+  </article>
 
-    </section>
+  <article class="stage st-jafa" id="jafa">
+    <header class="stage-head">
+      <div><h3>Jafa Indo Corpora</h3>
+      <p>Situs cabang Magelang untuk perusahaan penempatan pekerja migran. Calon pelamar menyaring lowongan menurut negara, lalu melihat gaji dan kuota di satu tempat. Coba saringannya.</p></div>
+    </header>
+    <div class="jafa-grid">
+      <div class="jafa-foto">
+        <img src="assets/img/jafa-beranda.webp" width="1179" height="714" loading="lazy" alt="Beranda Jafa Indo Corpora dengan daftar negara penempatan">
+        <img class="kedua" src="assets/img/jafa-lowongan.webp" width="1179" height="718" loading="lazy" alt="Halaman lowongan dengan saringan negara dan kartu pekerjaan">
+      </div>
+      <div class="lowongan">
+        <div class="chips" id="negara" role="group" aria-label="Saring menurut negara"><button type="button" data-n="semua" aria-pressed="true">Semua</button><button type="button" data-n="hk" aria-pressed="false">Hong Kong</button><button type="button" data-n="tw" aria-pressed="false">Taiwan</button><button type="button" data-n="sg" aria-pressed="false">Singapura</button><button type="button" data-n="my" aria-pressed="false">Malaysia</button><button type="button" data-n="pl" aria-pressed="false">Polandia</button></div>
+        <ul id="lowongan">
+          <li data-n="hk"><div><b>Caregiver Lansia</b><span>Hong Kong</span></div><div class="gaji"><b>HKD 4.730</b><span>10 kuota</span></div></li>
+          <li data-n="tw"><div><b>Pekerja Pabrik Elektronik</b><span>Taiwan</span></div><div class="gaji"><b>TWD 27.470</b><span>25 kuota</span></div></li>
+          <li data-n="sg"><div><b>Asisten Rumah Tangga</b><span>Singapura</span></div><div class="gaji"><b>SGD 620</b><span>8 kuota</span></div></li>
+          <li data-n="my"><div><b>Operator Manufaktur</b><span>Malaysia</span></div><div class="gaji"><b>MYR 1.500</b><span>30 kuota</span></div></li>
+          <li data-n="pl"><div><b>Pekerja Pertanian</b><span>Polandia</span></div><div class="gaji"><b>PLN 3.200</b><span>15 kuota</span></div></li>
+          <li data-n="sg"><div><b>Cleaning Service Hotel</b><span>Singapura</span></div><div class="gaji"><b>SGD 1.400</b><span>12 kuota</span></div></li>
+        </ul>
+        <p class="hint"><span id="jafa-info" role="status">6 lowongan</span>, gaji per bulan, data contoh dari situsnya</p>
+      </div>
+    </div>
+  </article>
+</section>
 
-    <section id="contact">
-        <div class="contact main-container">
-            <div class="contact-left">
-                <form class="contact-form" action="https://formspree.io/f/mrbzajbn" method="POST">
-                    <div>
-                        <input type="text" placeholder="Name" name="name">
-                    </div>
-                    <div>
-                        <input type="text" placeholder="Email" name="email">
-                    </div>
-                    <div>
-                        <textarea name="message" id="message" placeholder="Message" cols="30" rows="10"></textarea>
-                    </div>
-                    <div>
-                        <button class="btn-submit">Send Message</button>
-                    </div>
-                </form>
-            </div>
-            <div class="contact-right">
+<section class="tentang" id="tentang" data-tone="gelap">
+  <div class="wrap tentang-grid">
+    <figure class="foto"><img src="assets/img/fajar.webp" width="1100" height="1100" loading="lazy" alt="Potret Fajar Sindu Nugroho mengenakan kemeja hitam"></figure>
+    <div class="tentang-text">
+      <h2>Nama saya adalah pemandangan di halaman depan</h2>
+      <dl class="arti">
+        <div><dt><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#fajar"/></svg>Fajar</dt><dd>Matahari terbit</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#sindu"/></svg>Sindu</dt><dd>Air, sungai</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#nugroho"/></svg>Nugroho</dt><dd>Anugerah</dd></div>
+      </dl>
+      <p>Saya kuliah Sistem Informasi di AMIKOM dan Pendidikan Administrasi Perkantoran di UNY. Dari yang pertama saya belajar membuat perangkat lunak, dari yang kedua saya paham surat, arsip, dan pembukuan yang sering jadi alasan perangkat lunak itu dibuat.</p>
+    </div>
+  </div>
+  <div class="wrap bekal">
+    <div>
+      <h3>Yang saya kerjakan</h3>
+      <ul class="kerja">
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#tampilan"/></svg><div><b>Front end</b><p>Situs dan aplikasi responsif dengan HTML, CSS, JavaScript, React, dan Vue.js</p></div></li>
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#server"/></svg><div><b>Back end</b><p>Logika server, basis data, API, dan keamanan data</p></div></li>
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#buku-kas"/></svg><div><b>Akuntansi</b><p>Pembukuan, anggaran, dan laporan pajak dengan perangkat lunak akuntansi</p></div></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Pendidikan</h3>
+      <ol class="sekolah">
+        <li><span class="th">2024 sampai kini</span><b>Universitas AMIKOM Yogyakarta</b><span>Sistem Informasi</span></li>
+        <li><span class="th">2023 sampai kini</span><b>Universitas Negeri Yogyakarta</b><span>Pendidikan Administrasi Perkantoran</span></li>
+        <li><span class="th">2020 sampai 2023</span><b>SMA Negeri 1 Pakem</b><span>Ilmu Pengetahuan Sosial</span></li>
+      </ol>
+      <a class="btn btn-line" href="assets/docs/cv-fajar-sindu-nugroho.pdf" download>Unduh CV <svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#unduh"/></svg></a>
+    </div>
+  </div>
+</section>
 
-                <div class="contact-item">
-                    <div class="contact-item-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M11.467 8.444l.871 3.431 2.596-6.861-6.934 2.573 3.467.857zm.533-8.444c-4.418 0-8 3.479-8 7.77 0 4.358 3.5 7.337 8 11.23 4.5-3.893 8-6.872 8-11.23 0-4.291-3.582-7.77-8-7.77zm0 13.723c-3.241 0-5.866-2.6-5.866-5.806s2.625-5.806 5.866-5.806 5.866 2.6 5.866 5.806-2.625 5.806-5.866 5.806zm8 2.277h-1.801c-.629.673-1.316 1.335-2.041 2h2.605l.5 1h-4.218l-1.146 1h1.025l.858 2h-7.487l.858-2h.947c-.389-.336-.772-.669-1.147-1h-1.995l-1.011-1h1.895c-.725-.664-1.41-1.327-2.039-2h-1.803l-4 8h24l-4-8zm-12.794 6h-3.97l1.764-3.528 1.516 1.528h1.549l-.859 2zm8.808-2h3.75l1 2h-3.892l-.858-2z"/></svg></div>
-                    <div class="contact-item-detail">
-                        <h4>Addres</h4>
-                        <p>Perum Pamungkas B.14, Umbulmartani, Ngemplak, Sleman, Yogyakarta</p>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <div class="contact-item-icon"><svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"><path d="M16 22.621l-3.521-6.795c-.007.004-1.974.97-2.064 1.011-2.24 1.086-6.799-7.82-4.609-8.994l2.082-1.026-3.492-6.817-2.106 1.039c-1.639.855-2.313 2.666-2.289 4.916.075 6.948 6.809 18.071 12.309 18.045.541-.003 1.07-.113 1.58-.346.121-.055 2.102-1.029 2.11-1.033zm-2.5-13.621c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5.672-1.5 1.5-1.5zm9 0c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5.672-1.5 1.5-1.5zm-4.5 0c.828 0 1.5.672 1.5 1.5s-.672 1.5-1.5 1.5-1.5-.672-1.5-1.5.672-1.5 1.5-1.5z"/></svg></div>
-                    <div class="contact-item-detail">
-                        <h4>Phone</h4>
-                        <p>+62 895 410 283 815</p>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <div class="contact-item-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 .02c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm6.99 6.98l-6.99 5.666-6.991-5.666h13.981zm.01 10h-14v-8.505l7 5.673 7-5.672v8.504z"/></svg></div>
-                    <div class="contact-item-detail">
-                        <h4>Email</h4>
-                        <p>fajarnaga2005@gmail.com</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-icons">
-            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M15.233 5.488c-.843-.038-1.097-.046-3.233-.046s-2.389.008-3.232.046c-2.17.099-3.181 1.127-3.279 3.279-.039.844-.048 1.097-.048 3.233s.009 2.389.047 3.233c.099 2.148 1.106 3.18 3.279 3.279.843.038 1.097.047 3.233.047 2.137 0 2.39-.008 3.233-.046 2.17-.099 3.18-1.129 3.279-3.279.038-.844.046-1.097.046-3.233s-.008-2.389-.046-3.232c-.099-2.153-1.111-3.182-3.279-3.281zm-3.233 10.62c-2.269 0-4.108-1.839-4.108-4.108 0-2.269 1.84-4.108 4.108-4.108s4.108 1.839 4.108 4.108c0 2.269-1.839 4.108-4.108 4.108zm4.271-7.418c-.53 0-.96-.43-.96-.96s.43-.96.96-.96.96.43.96.96-.43.96-.96.96zm-1.604 3.31c0 1.473-1.194 2.667-2.667 2.667s-2.667-1.194-2.667-2.667c0-1.473 1.194-2.667 2.667-2.667s2.667 1.194 2.667 2.667zm4.333-12h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm.952 15.298c-.132 2.909-1.751 4.521-4.653 4.654-.854.039-1.126.048-3.299.048s-2.444-.009-3.298-.048c-2.908-.133-4.52-1.748-4.654-4.654-.039-.853-.048-1.125-.048-3.298 0-2.172.009-2.445.048-3.298.134-2.908 1.748-4.521 4.654-4.653.854-.04 1.125-.049 3.298-.049s2.445.009 3.299.048c2.908.133 4.523 1.751 4.653 4.653.039.854.048 1.127.048 3.299 0 2.173-.009 2.445-.048 3.298z"/></svg></a>
-            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
-            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-.139 9.237c.209 4.617-3.234 9.765-9.33 9.765-1.854 0-3.579-.543-5.032-1.475 1.742.205 3.48-.278 4.86-1.359-1.437-.027-2.649-.976-3.066-2.28.515.098 1.021.069 1.482-.056-1.579-.317-2.668-1.739-2.633-3.26.442.246.949.394 1.486.411-1.461-.977-1.875-2.907-1.016-4.383 1.619 1.986 4.038 3.293 6.766 3.43-.479-2.053 1.08-4.03 3.199-4.03.943 0 1.797.398 2.395 1.037.748-.147 1.451-.42 2.086-.796-.246.767-.766 1.41-1.443 1.816.664-.08 1.297-.256 1.885-.517-.439.656-.996 1.234-1.639 1.697z"/></svg></a>
-            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-4.466 19.59c-.405.078-.534-.171-.534-.384v-2.195c0-.747-.262-1.233-.55-1.481 1.782-.198 3.654-.875 3.654-3.947 0-.874-.312-1.588-.823-2.147.082-.202.356-1.016-.079-2.117 0 0-.671-.215-2.198.82-.64-.18-1.324-.267-2.004-.271-.68.003-1.364.091-2.003.269-1.528-1.035-2.2-.82-2.2-.82-.434 1.102-.16 1.915-.077 2.118-.512.56-.824 1.273-.824 2.147 0 3.064 1.867 3.751 3.645 3.954-.229.2-.436.552-.508 1.07-.457.204-1.614.557-2.328-.666 0 0-.423-.768-1.227-.825 0 0-.78-.01-.055.487 0 0 .525.246.889 1.17 0 0 .463 1.428 2.688.944v1.489c0 .211-.129.459-.528.385-3.18-1.057-5.472-4.056-5.472-7.59 0-4.419 3.582-8 8-8s8 3.581 8 8c0 3.533-2.289 6.531-5.466 7.59z"/></svg></a>
-        </div>
-        <p>&#169; 2023 - Fajar Sindu Nugroho</p>
-    </footer>
-
-    <script src="scripts/main.js"></script>
-
+<section class="kontak" id="kontak" data-tone="gelap">
+  <div class="wrap kontak-grid">
+    <div class="kontak-text">
+      <h2>Ceritakan urusanmu, saya buatkan websitenya</h2>
+      <ul class="jalur">
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#surat"/></svg><a href="mailto:fajarnaga2005@gmail.com">fajarnaga2005@gmail.com</a><button type="button" class="copy" id="salin" aria-label="Salin alamat email"><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#salin"/></svg></button><span id="salin-info" role="status"></span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#pesan"/></svg><a href="https://wa.me/62895410283815" target="_blank" rel="noopener">+62 895 410 283 815</a></li>
+        <li><svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#ponsel"/></svg><a href="https://www.instagram.com/maxcodeww" target="_blank" rel="noopener">@maxcodeww di Instagram</a></li>
+      </ul>
+    </div>
+    <form class="letter" id="letter" novalidate>
+      <label for="k-nama">Nama</label>
+      <input id="k-nama" name="nama" autocomplete="name" maxlength="80" required aria-describedby="k-err">
+      <label for="k-pesan">Pesan</label>
+      <textarea id="k-pesan" name="pesan" rows="5" maxlength="1000" required aria-describedby="k-err"></textarea>
+      <p class="err" id="k-err" role="alert"></p>
+      <button class="btn btn-ink" type="submit">Lanjut ke WhatsApp <svg class="ic" aria-hidden="true"><use href="assets/icons/sprite.svg#buka"/></svg></button>
+    </form>
+  </div>
+  <footer class="wrap foot"><p>© 2026 Fajar Sindu Nugroho</p><p>Yogyakarta</p><a href="#atas">Kembali ke pagi</a></footer>
+</section>
+</main>
+<script src="js/scene.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

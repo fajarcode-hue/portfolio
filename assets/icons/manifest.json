@@ -1,0 +1,134 @@
+{
+  "name": "ikon-fajar",
+  "style": "fajar-outline",
+  "framework": "svg",
+  "grid": 24,
+  "icons": [
+    {
+      "name": "fajar",
+      "label": "Matahari terbit",
+      "group": "nama",
+      "tags": [],
+      "component": "FajarIcon"
+    },
+    {
+      "name": "sindu",
+      "label": "Air",
+      "group": "nama",
+      "tags": [],
+      "component": "SinduIcon"
+    },
+    {
+      "name": "nugroho",
+      "label": "Anugerah",
+      "group": "nama",
+      "tags": [],
+      "component": "NugrohoIcon"
+    },
+    {
+      "name": "tampilan",
+      "label": "Front end",
+      "group": "keahlian",
+      "tags": [],
+      "component": "TampilanIcon"
+    },
+    {
+      "name": "server",
+      "label": "Back end",
+      "group": "keahlian",
+      "tags": [],
+      "component": "ServerIcon"
+    },
+    {
+      "name": "buku-kas",
+      "label": "Akuntansi",
+      "group": "keahlian",
+      "tags": [],
+      "component": "BukuKasIcon"
+    },
+    {
+      "name": "laptop",
+      "label": "Laptop",
+      "group": "perangkat",
+      "tags": [],
+      "component": "LaptopIcon"
+    },
+    {
+      "name": "ponsel",
+      "label": "Ponsel",
+      "group": "perangkat",
+      "tags": [],
+      "component": "PonselIcon"
+    },
+    {
+      "name": "surat",
+      "label": "Email",
+      "group": "kontak",
+      "tags": [],
+      "component": "SuratIcon"
+    },
+    {
+      "name": "pesan",
+      "label": "Pesan",
+      "group": "kontak",
+      "tags": [],
+      "component": "PesanIcon"
+    },
+    {
+      "name": "tiket",
+      "label": "Tiket",
+      "group": "karya",
+      "tags": [],
+      "component": "TiketIcon"
+    },
+    {
+      "name": "buka",
+      "label": "Buka situs",
+      "group": "aksi",
+      "tags": [],
+      "component": "BukaIcon"
+    },
+    {
+      "name": "geser",
+      "label": "Geser",
+      "group": "aksi",
+      "tags": [],
+      "component": "GeserIcon"
+    },
+    {
+      "name": "turun",
+      "label": "Ke bawah",
+      "group": "aksi",
+      "tags": [],
+      "component": "TurunIcon"
+    },
+    {
+      "name": "salin",
+      "label": "Salin",
+      "group": "aksi",
+      "tags": [],
+      "component": "SalinIcon"
+    },
+    {
+      "name": "unduh",
+      "label": "Unduh",
+      "group": "aksi",
+      "tags": [],
+      "component": "UnduhIcon"
+    },
+    {
+      "name": "ulang",
+      "label": "Ulangi",
+      "group": "aksi",
+      "tags": [],
+      "component": "UlangIcon"
+    },
+    {
+      "name": "toga",
+      "label": "Pendidikan",
+      "group": "keahlian",
+      "tags": [],
+      "component": "TogaIcon"
+    }
+  ]
+}
